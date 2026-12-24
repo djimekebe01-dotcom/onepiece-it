@@ -29,3 +29,9 @@ Déploiement d'une infrastructure informatique Windows et Linux dans un environn
 ## Portail web
 
 [Accéder à ONE PIECE IT](https://djimekebe01-dotcom.github.io/onepiece-it/)
+
+
+## Documentation technique
+
+[Consulter la documentation ONE PIECE IT (PDF)](ONE_PIECE_IT_Road_to_Grand_Line_GitHub.pdf)
+
