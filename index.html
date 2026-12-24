@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ONE PIECE IT - Road to Grand Line</title>
+
+    <meta name="description" content="Portfolio technique de Djime Kebe - Projet personnel TSSR, administration systèmes et réseaux.">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+        }
+
+        header {
+            background: #1e293b;
+            padding: 35px;
+            text-align: center;
+            border-bottom: 3px solid #fbbf24;
+        }
+
+        h1 {
+            color: #fbbf24;
+            font-size: 40px;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .luffy {
+            width: 100%;
+            max-width: 650px;
+            height: auto;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+
+        .intro h2 {
+            color: #fbbf24;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 4px solid #fbbf24;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            background: #334155;
+            transform: translateY(-4px);
+        }
+
+        .card h3 {
+            color: #fbbf24;
+        }
+
+        .done {
+            color: #22c55e;
+        }
+
+        .progress {
+            color: #fbbf24;
+        }
+
+        .future {
+            color: #94a3b8;
+        }
+
+        .about {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 40px;
+            border-left: 4px solid #fbbf24;
+            line-height: 1.7;
+        }
+
+        .about h2 {
+            color: #fbbf24;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid #334155;
+        }
+
+        footer a {
+            color: #fbbf24;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 28px;
+            }
+
+            main {
+                padding: 15px;
+            }
+
+            header {
+                padding: 20px;
+            }
+
+            .services {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🏴‍☠️ ONE PIECE IT</h1>
+        <p>ROAD TO GRAND LINE</p>
+        <p>Portfolio technique - Systèmes et Réseaux</p>
+    </header>
+
+    <main>
+
+        <div class="intro">
+
+            <img src="images/Luffy.jpg"
+                 alt="Monkey D. Luffy"
+                 class="luffy">
+
+            <h2>Bienvenue à bord du Thousand Sunny !</h2>
+
+            <p>
+                Projet personnel de conception et d'administration
+                d'une infrastructure informatique virtualisée.
+            </p>
+
+            <p>
+                Une aventure technique inspirée de l'univers
+                One Piece, dans le cadre de ma formation TSSR.
+            </p>
+
+        </div>
+
+        <div class="services">
+
+            <div class="card">
+                <h3>Gear 2 - Windows Server 2025</h3>
+                <p>AD DS, DNS, DHCP, GPO et partages SMB.</p>
+                <p>Gestion centralisée des utilisateurs,
+                   des ordinateurs et des ressources.</p>
+                <p class="done">✔ Réalisé</p>
+            </div>
+
+            <div class="card">
+                <h3>Gear 3 - Debian 13</h3>
+                <p>Apache2, SSH, intranet et services Linux.</p>
+                <p class="done">✔ Serveur Apache2 opérationnel</p>
+                <p class="done">✔ Accès SSH fonctionnel</p>
+                <p class="done">✔ Résolution DNS interne</p>
+                <p class="progress">Projet en cours d'évolution</p>
+            </div>
+
+            <div class="card">
+                <h3>Windows 10</h3>
+                <p>Poste client intégré au domaine Active Directory.</p>
+                <p>Application des stratégies de groupe
+                   et accès aux ressources partagées.</p>
+                <p class="done">✔ Réalisé</p>
+            </div>
+
+            <div class="card">
+                <h3>Boundman - GLPI</h3>
+                <p>Gestion du parc informatique,
+                   inventaire et ticketing.</p>
+                <p class="future">À venir dans le homelab</p>
+            </div>
+
+            <div class="card">
+                <h3>Tankman - pfSense</h3>
+                <p>VLAN, pare-feu, segmentation
+                   et sécurité réseau.</p>
+                <p class="future">À venir dans le homelab</p>
+            </div>
+
+            <div class="card">
+                <h3>Snakeman - Zabbix</h3>
+                <p>Supervision des équipements,
+                   disponibilité des services et alertes.</p>
+                <p class="future">À venir</p>
+            </div>
+
+            <div class="card">
+                <h3>Red Roc - Wazuh</h3>
+                <p>Cybersécurité, analyse des événements
+                   et détection des incidents.</p>
+                <p class="future">À venir</p>
+            </div>
+
+            <div class="card">
+                <h3>Gear 5 - Automatisation</h3>
+                <p>Bash, PowerShell, API
+                   et automatisation des sauvegardes.</p>
+                <p class="future">À venir</p>
+            </div>
+
+        </div>
+
+        <section class="about">
+
+            <h2>À propos du projet</h2>
+
+            <p>
+                Je suis Djime Kebe, apprenti technicien informatique
+                et étudiant en formation Technicien Supérieur
+                Systèmes et Réseaux (TSSR).
+            </p>
+
+            <p>
+                ONE PIECE IT est un projet personnel qui me permet
+                de développer mes compétences en administration
+                systèmes et réseaux à travers un environnement
+                virtualisé sous VMware Workstation.
+            </p>
+
+            <p>
+                Chaque Gear représente une nouvelle étape
+                de mon apprentissage et de l'évolution
+                de mon infrastructure.
+            </p>
+
+            <p>
+                Ce portfolio présente mes réalisations.
+                Mon infrastructure informatique reste privée
+                et indépendante de ce site public.
+            </p>
+
+            <p>
+                <strong>L'aventure continue ! 🏴‍☠️</strong>
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>ONE PIECE IT - Road to Grand Line</p>
+
+        <p>Projet personnel TSSR | Djime Kebe</p>
+
+        <p>
+            <a href="https://github.com/djimekebe01-dotcom/onepiece-it"
+               target="_blank"
+               rel="noopener noreferrer">
+                Découvrir mon dépôt GitHub
+            </a>
+        </p>
+
+        <p>Projet pédagogique indépendant et non officiel.</p>
+
+    </footer>
+
+</body>
+</html>
