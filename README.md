@@ -17,7 +17,10 @@ Déploiement d'une infrastructure informatique Windows et Linux dans un environn
 - Partages SMB et permissions NTFS
 - Apache2 et SSH
 - Portail intranet HTML/CSS
-
+- Sécurisation de l'intranet en HTTPS (SSL/TLS)
+- Autorité de certification interne (CA)
+- Redirection automatique HTTP vers HTTPS
+  
 ## Prochaines évolutions
 
 - GLPI : gestion des incidents et du parc informatique
